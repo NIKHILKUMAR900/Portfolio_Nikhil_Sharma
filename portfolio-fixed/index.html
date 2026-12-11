@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Nikhil Sharma, an aspiring AI/ML engineer and developer." />
+    
+
+    <title>Nikhil Sharma | AI/ML Developer</title>
+
+    <!-- <link
+      rel="preload"
+      href="assets/logo.svg"
+      as="image"
+      type="image/svg+xml"
+    /> -->
+
+    <link
+      rel="preload"
+      href="assets/topographical_map_art_bg.svg"
+      as="image"
+      type="image/svg+xml"
+    />
+
+    <link
+      rel="preload"
+      href="fonts/tanker/Tanker-Regular.woff2"
+      crossorigin="anonymous"
+      as="font"
+      type="font/woff2"
+    />
+
+    <link rel="icon" href="favicon.png" type="image/png" sizes="33x33" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any" />
+
+    <link
+      rel="stylesheet"
+      href="css/animations/index-animations.css"
+      id="main-theme-sheet"
+    />
+    <link
+      rel="stylesheet"
+      href="css/style.min.css"
+      id="main-theme-sheet"
+    />
+
+    <!-- SCRIPTS FOR INTERACTIVE COMPONENTS -->
+
+    <script src="js/preloader.js" defer></script>
+    <script src="js/nav_menu.js" defer></script>
+    <script src="js/ticker_logic.js" defer></script>
+    <script src="js/load_icons.js" defer></script>
+    <script src="js/daily_quote.js" defer></script>
+    <script src="js/parallax_tilt.js" defer></script>
+    <script src="js/animations.js" defer></script>
+  </head>
+  <body>
+    <div id="loading-screen">
+      <div class="loader-matrix-container">
+        <div class="matrix-dot"></div>
+        <div class="matrix-dot"></div>
+        <div class="matrix-dot matrix-hero"></div>
+        <div class="matrix-dot"></div>
+      </div>
+    </div>
+
+    <main>
+      <!-- HERO SECTION WITH TOPOGRAPHICAL BACKGROUND -->
+      <header class="hero-section">
+        <!-- HERO CONTAINER FOR TEXT IDENTITIES -->
+
+        <nav class="navbar">
+          <div class="nav-container">
+            <a
+              href="index.html"
+              class="logo-link"
+              alt="AK-logo"
+              aria-label="Nikhil Sharma Home"
+            >
+              <div class="logo-item" data-src="assets/logo.svg"></div>
+            </a>
+
+            <!-- Hamburger Toggle (Hidden on desktop) -->
+            <button
+              class="menu-toggle"
+              id="menu-toggle"
+              aria-label="Toggle navigation"
+            >
+              <span class="bar"></span>
+              <span class="bar"></span>
+              <span class="bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="nav-links">
+              <li><a href="gallery.html" class="nav-item">Gallery</a></li>
+              <li><a href="projects.html" class="nav-item">Projects</a></li>
+              <li><a href="blog.html" class="nav-item">Blog</a></li>
+              <li>
+                <a
+                  href="https://github.com/NIKHILKUMAR900"
+                  class="nav-item"
+                  target="_blank"
+                  >Github</a
+                >
+              </li>
+              <li><a href="contact.html" class="nav-item">Contact</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="hero-content">
+          <div class="headline-stack">
+            <h1 class="static-line">
+              HEY, I'M
+              <a
+                href="contact.html"
+                class="stroke-text name-button"
+                data-text="NIKHIL"
+                >NIKHIL</a
+              >
+            </h1>
+
+            <div class="action-line">
+              <span class="action-static">AND I'M&nbsp;</span>
+              <!-- The Ticker Window -->
+              <span class="ticker-wrapper">
+                <span class="ticker-track" id="ticker-track">
+                  <span class="ticker-item">AN AI/ML LEARNER</span><span class="ticker-item">A PYTHON DEVELOPER</span><span class="ticker-item">A PROBLEM SOLVER</span><span class="ticker-item">A DATA ENTHUSIAST</span><span class="ticker-item">A BUILDER</span><span class="ticker-item">A STUDENT</span><span class="ticker-item-gold">STILL LEARNING.</span><span class="ticker-item">AN AI/ML LEARNER</span>
+                </span>
+              </span>
+            </div>
+            <p class="hero-intro">A curious technology enthusiast learning to build intelligent solutions through code, data, and practical projects.</p>
+            <div class="software-stack-container">
+              <p class="stack-label">my toolkit</p>
+
+              <div class="icon-flex-row-lang tertiary-stack">
+                <div class="icon-item">
+                  <div
+                    class="link-icon"
+                    data-src="assets/icons/lang/python.svg"
+                  ></div>
+                </div>
+                <div class="icon-item">
+                  <div
+                    class="link-icon"
+                    data-src="assets/icons/lang/html.svg"
+                  ></div>
+                </div>
+                <div class="icon-item">
+                  <div
+                    class="link-icon"
+                    data-src="assets/icons/lang/css.svg"
+                  ></div>
+                </div>
+                <div class="icon-item">
+                  <div
+                    class="link-icon"
+                    data-src="assets/icons/lang/sql.svg"
+                  ></div>
+                </div>
+                <div class="icon-item">
+                  <div
+                    class="link-icon"
+                    data-src="assets/icons/lang/python.svg"
+                  ></div>
+                </div>
+              </div>
+              <p class="stack-label">Python · C · HTML · CSS · SQL · Machine Learning · NumPy · Pandas</p>
+            </div>
+          </div>
+        </div>
+      </header>
+    </main>
+
+    <section class="project-index">
+      <div class="ascii-leaf-parent-container">
+        <div id="ascii-leaf-container" data-src="assets/ascii-leaf.svg"></div>
+      </div>
+      <div class="project-container">
+        <div class="project-contents">
+          <h1 class="project-heading-text">PROJECTS</h1>
+
+          <div class="project-list">
+            <a href="projects/fake-news-prediction.html" class="project-card-link"><section class="project-index-card"><div class="project-index-header"><span class="project-index-title">Fake News Prediction</span><span class="project-index-year">2026</span></div><p class="project-index-desc">A machine-learning academic project exploring classification of news headlines and article text.</p></section></a>
+            <a href="projects/air-quality-prediction.html" class="project-card-link"><section class="project-index-card"><div class="project-index-header"><span class="project-index-title">Air Quality Prediction</span><span class="project-index-year">2026</span></div><p class="project-index-desc">A planned local air-quality prediction application focused on Phagwara, Punjab.</p></section></a>
+            <a href="projects/weather-etl-pipeline.html" class="project-card-link"><section class="project-index-card"><div class="project-index-header"><span class="project-index-title">Weather ETL Pipeline</span><span class="project-index-year">2026</span></div><p class="project-index-desc">A data engineering learning project using Python, Pandas and SQL.</p></section></a>
+          </div>
+
+          <div class="project-btn-wrapper">
+            <a href="projects.html" class="projects-page-link">
+              View All Projects
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blog-index">
+      <div class="ascii-leaves-parent-container">
+        <div
+          id="ascii-leaves-container"
+          data-src="assets/ascii-leaves.svg"
+        ></div>
+      </div>
+      <div class="blog-container">
+        <div class="blog-contents">
+          <h1 class="blog-heading-text">BLOGS</h1>
+
+          <div class="blog-index-list" id="blog-index-list">
+            <a href="blogs/building-projects.html" class="blog-single-link"><section class="blog-index-card"><div class="blog-index-header"><span class="blog-index-year">Dec, 2026</span><span class="blog-index-title">Building Projects While Learning to Code</span></div></section></a>
+            <a href="blogs/first-steps-data-analysis.html" class="blog-single-link"><section class="blog-index-card"><div class="blog-index-header"><span class="blog-index-year">Dec, 2026</span><span class="blog-index-title">My First Steps with Data Analysis</span></div></section></a>
+            <a href="blogs/learning-ai-ml.html" class="blog-single-link"><section class="blog-index-card"><div class="blog-index-header"><span class="blog-index-year">Dec, 2026</span><span class="blog-index-title">Learning AI and Machine Learning from the Foundations</span></div></section></a>
+</div>
+
+          <div class="blog-btn-wrapper">
+            <a href="blog.html" class="blog-page-link"> View All Thoughts </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- <div class="checkerboard-divider"></div> -->
+
+
+
+    <section class="daily-quote-section">
+      <div class="quote-container">
+        <!-- <span class="quote-label">DAILY MOTIF</span> -->
+        <p id="daily-quote-text" class="quote-text">Loading inspiration...</p>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+        <h1 class="footer-h1">Nikhil Sharma</h1>
+        <p class="footer-p">
+          Aspiring AI/ML engineer and developer learning by building practical projects. Explore my work, learning notes, and experiments.
+        </p>
+
+        <div class="footer-socials">
+          <a
+            href="https://github.com/NIKHILKUMAR900"
+            class="social-link"
+            target="_blank"
+            aria-label="GitHub"
+          >
+            <img
+              src="assets/icons/socials/github.svg"
+              class="social-icon"
+              alt="GitHub"
+            />
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/nikhil-kumar-b8a389286/"
+            class="social-link"
+            target="_blank"
+            aria-label="LinkedIn"
+          >
+            <img
+              src="assets/icons/socials/linkedin.svg"
+              class="social-icon"
+              alt="LinkedIn"
+            />
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
